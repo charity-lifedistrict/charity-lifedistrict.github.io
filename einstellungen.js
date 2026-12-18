@@ -12,7 +12,7 @@ window.EINSTELLUNGEN = {
   spendenziel: "300.00",
 
   // Link zu eurem Discord (leer lassen = kein Discord-Button)
-  discordLink: "",
+  discordLink: "discord.gg/lifedistrict",
 
   // Wie viele Kugeln den Baum komplett machen
   kugelnAmBaum: 60,
