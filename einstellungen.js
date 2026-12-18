@@ -1,5 +1,5 @@
 /* =====================================================================
-   Life District Charity – EINSTELLUNGEN
+   SpassFabrik Charity – EINSTELLUNGEN
    Nur diese Datei bearbeiten. Speichern, hochladen, fertig.
 
    Beträge schreibt ihr ganz normal in Anführungszeichen:
