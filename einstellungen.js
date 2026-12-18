@@ -33,8 +33,10 @@ window.EINSTELLUNGEN = {
     { name: "[SF] Tristan Holy.",   betrag: "10", partner: "Aktionsgruppe Kinder in Not" },
     { name: "[SF] Jason Bricks.",   betrag: "25", partner: "Deutsche Krebshilfe" },
     { name: "MNC | 𝕳𝖊𝖈𝖙𝖔𝖗 𝕭𝖑𝖆𝖈𝖐.",   betrag: "10", partner: "Deutsche Krebshilfe" },
-    { name: "[SF] D .Russo.",      betrag: "15", partner: "Deutsche Krebshilfe" },
-    { name: "Ivy DiXon._.WLC.",    betrag: "15", partner: "Deutsche Krebshilfe" },
+    { name: "[SF] D .Russo.",       betrag: "15", partner: "Deutsche Krebshilfe" },
+    { name: "Ivy DiXon._.WLC.",     betrag: "15", partner: "Deutsche Krebshilfe" },
+    { name: "Omar DeLaKush.",       betrag: "3", partner: "Katzenschutzfreunde Rhein-Ahr-Eifel" },
+    { name: "WhatsUp.",             betrag: "5", partner: "Deutsche Krebshilfe" },
     // { name: "Anonym",         betrag: "50",    partner: "Deutsche Krebshilfe" },
 
   ],
